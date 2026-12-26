@@ -1,3 +1,3 @@
-# Doce da Esquina
+# Bunsembly
 
-Em breve no Delyxar. Instalacao pelo Douglas Felix Launcher.
+Disponível para PC e Android. Instalação pelo Douglas Felix Launcher.
